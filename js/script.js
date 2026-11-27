@@ -19,3 +19,25 @@ function voltarzinho(){
     inicio.style.color = ''
 }
 
+
+function brancao(){
+    var quemsomos = document.querySelector('#quemsomos')
+    quemsomos.style.color = 'white'
+}
+
+function voltarzao(){
+    var quemsomos = document.querySelector('#quemsomos')
+    quemsomos.style.color = ''
+}
+
+
+function bran(){
+    var destaques=document.querySelector('#destaques')
+    destaques.style.color = 'white'
+}
+
+function vol(){
+    var destaques=document.querySelector('#destaques')
+    destaques.style.color=''
+
+}

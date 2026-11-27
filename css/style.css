@@ -9,6 +9,7 @@ header{
     height:60px ;
     display: flex;
     flex-direction: row;
+    justify-content: space-between;
     img{
         width:50px ;
         height: 50px;
@@ -24,24 +25,24 @@ header{
         background-color: black;
         width: 1px;
         height: 40px;
-        margin-left: 10px;
         margin-top: 10px;
       
     }
 
     p{
-        margin-left: 100px;
+    
+
         margin-bottom: 60px;
       
     }
 
     button{
-        margin-left: 150px;
         height: 20px;
         margin-top: 15px;
         border: none;
         background-color: #E8D2B3;
         font-weight: bold;
+        margin-right: 10px;
     }
 }
 
@@ -50,22 +51,20 @@ header{
     height: 200px;
 }
 
-.grandona{
-    display: flex;
-    flex-direction: row;
-
-    img{
-        width: 230px;
-        height: 280px;
-        margin-top: 80px;
-    }
-}
 .dois{
     width: 70%;
     height: 180px;
     border:2px solid black;
     margin-top: 30px;
     border-radius: 20px;
+    display: flex;
+    flex-direction: row;
+
+    img{
+        width: 230px;
+        height: 180px;
+        margin-top: -25px;
+    }
 
     p{
         margin-left: 20px;
@@ -91,24 +90,43 @@ header{
 }
 
 .tres{
-    width: 70%;
+  
+    width: 53%;
     height: 180px;
     border: 2px solid black;
     border-radius: 20px;
-    margin-left: 50px;
+    display: flex;
+    flex-direction: column;
+    margin-top: 50px;
+    margin-left: 150px;
+
+    .pzinho{
+        display: flex;
+        flex-direction: row;
+        margin-left: 100px;
+        margin-top: -30px;
+    }
 
     p{
         margin-left: 20px;
     }
 
-    h3{
+    img{
+        width: 300px;
+        height: 100px;
+        margin-left: 100px;
+    }
+
+    h2{
+        font-weight: bold;
         font-size: 20px;
-        margin-left: 20px;
+        text-align: center;
+
     }
 }
 
 .cinco{
-    width: 70%;
+    width: 50%;
     height: 180px;
     border: 2px solid black;
     border-radius: 20px;
@@ -133,4 +151,180 @@ footer{
         text-align: center;
         font-size: 15PX;
      }
+}
+
+@media (max-width:768px){
+    header{
+        height: auto;
+        flex-wrap: wrap;
+        align-items: center;
+        padding: 10px;
+        gap: 10px;
+    }
+
+    header img{
+        margin-top: 0;
+    }
+
+    header h2{
+        margin: 0;
+        font-size: 24px;
+    }
+
+
+    header button{
+        margin-left: 0;
+        margin-top: 5px;
+        width: 120px;
+        height: 30px;
+        padding: 5px 10px;
+    }
+
+    header p{
+        margin-top: 60px;
+    }
+
+
+    .um{
+        padding: 15px 0;
+        height: auto;
+    }
+
+    .grandona
+    .divona{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .grandona img
+    .divona img{
+        width: 80%;
+        max-width: 230px;
+        height: auto;
+        margin-top: 20px;
+    }
+
+    .dois
+    .tres
+    .cinco{
+        width: 90%;
+        height: auto;
+        margin-left: 0;
+        margin-top: 20px;
+        padding: 15px;
+        box-sizing: border-box;
+    }
+
+    .dois h3
+    .tres h3
+    .tres p
+    .cinco h3
+    .cinco p{
+        margin-left: 0;
+    }
+
+
+    footer{
+        height: auto;
+        padding: 10px 0;
+        margin-top: 20px;
+    }
+}
+
+@media (max-width:375px){
+   body{
+    margin: 0;
+    padding: 0;
+   }
+
+   header{
+    height: auto;
+    flex-direction: column;
+    align-items: center;
+    padding: 10px 5px;
+    gap: 5px;
+   }
+
+   header img{
+    width: 35px;
+    height: 35px;
+    margin-top: 0;
+   }
+
+   header h2{
+    font-size: 18px;
+    margin: 0;
+   }
+
+   header p{
+    margin: 4px 0;
+    font-size: 13px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+   }
+
+   header button{
+    margin: 4px 0 0 ;
+    width: 90px;
+    height: 28px;
+    font-size: 13px;
+   }
+
+   .um{
+    height: auto;
+    padding: 8px 0;
+   }
+
+   .grandona
+   .divona{
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+   }
+
+   .grandona img
+   .divona img{
+    width: 50px;
+    height: 50px;
+    margin-top: 12px;
+   }
+
+   .dois
+   .tres
+   .cinco{
+    width: 92%;
+    height: auto;
+    margin: 12px auto 0 auto;
+    padding: 10px;
+    border-radius: 15px;
+    box-sizing: border-box;
+   }
+
+   .dois h3
+   .tres h3
+   .cinco h3{
+    font-size: 16px;
+    margin-left: 0;
+   }
+   
+
+   .tres p
+   .cinco p{
+    font-size: 13px;
+    margin-left: 0;
+   }
+
+   footer{
+    height: auto;
+    padding: 8px 4px;
+    margin-top: 15px;
+   }
+
+   footer p{
+    font-size: 12;
+    margin: 0;
+   }
+
 }
